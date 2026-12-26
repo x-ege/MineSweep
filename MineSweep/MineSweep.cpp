@@ -7,10 +7,11 @@
 */
 
 #include "MineSweep.h"
+#include <algorithm>
 
 #define PIXEL2BLOCK(x, y)               \
-    x = min(x / IMG_SIZE, m_width - 1); \
-    y = min(y / IMG_SIZE, m_height - 1)
+    x = (std::min)(x / IMG_SIZE, m_width - 1); \
+    y = (std::min)(y / IMG_SIZE, m_height - 1)
 
 extern BlockType MARK;
 extern int g_scrWidth, g_scrHeight;
